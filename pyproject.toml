@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "casemine"
+version = "0.1.0"
+description = "Build a deduped, clustered, representative LLM eval golden set from production interaction logs (JSONL). Offline, deterministic, no model/network/API key; emits a goldrun-ready case file."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Jay Tank", email = "tankjai24@gmail.com" }]
+requires-python = ">=3.9"
+dependencies = ["rich>=13.0"]
+keywords = ["llm", "eval", "evaluation", "golden-set", "ai-engineering", "llmops", "prompt", "log-template", "clustering", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Software Development :: Testing",
+    "Topic :: Utilities",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+casemine = "cli:main"
+
+[project.urls]
+Homepage = "https://github.com/jay-tank/casemine"
+Repository = "https://github.com/jay-tank/casemine"
+Issues = "https://github.com/jay-tank/casemine/issues"
+
+[tool.setuptools]
+py-modules = ["cli", "models", "loader", "normalize", "cluster", "emit", "render"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
