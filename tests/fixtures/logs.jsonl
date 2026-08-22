@@ -1,0 +1,10 @@
+{"prompt": "Summarize order ORD-8842 placed on 2026-08-01 for $42.50", "response": "Order ORD-8842 for $42.50 was placed on Aug 1, 2026.", "feature": "summary", "rating": 5}
+{"prompt": "Summarize order ORD-1099 placed on 2026-08-03 for $15.00", "response": "Order ORD-1099 for $15.00 was placed on Aug 3, 2026.", "feature": "summary", "rating": 4}
+{"prompt": "Summarize order ORD-7731 placed on 2026-08-05 for $220.99", "response": "Order ORD-7731 for $220.99 was placed on Aug 5, 2026.", "feature": "summary"}
+{"prompt": "Summarize order ORD-8842 placed on 2026-08-01 for $42.50", "response": "Order ORD-8842 for $42.50 was placed on Aug 1, 2026.", "feature": "summary", "rating": 5}
+{"prompt": "Summarize order ORD-4410 placed on 2026-08-09 for $9.99", "response": "Order ORD-4410 for $9.99 was placed on Aug 9, 2026.", "feature": "summary"}
+{"prompt": "Summarize order ORD-2202 placed on 2026-08-11 for $88.00", "response": "Order ORD-2202 for $88.00 was placed on Aug 11, 2026.", "feature": "summary", "rating": 3}
+{"prompt": "Translate 'hello' into French for user user_4f9c2b", "response": "bonjour", "feature": "translate", "rating": 5}
+{"prompt": "Translate 'hello' into French for user user_77aa10", "response": "bonjour", "feature": "translate"}
+{"messages": [{"role": "user", "content": "Translate 'hello' into French for user user_9931cd"}], "response": "bonjour", "feature": "translate", "rating": 4}
+{"prompt": "What is the capital of France?", "response": "Paris.", "feature": "qa"}
