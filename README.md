@@ -4,7 +4,7 @@
 
 <!-- HASHNODE_ARTICLE_URL -->
 
-[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Every team that ships an LLM feature is told to "build an eval set." So someone

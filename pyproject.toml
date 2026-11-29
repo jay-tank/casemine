@@ -9,7 +9,7 @@ description = "Build a deduped, clustered, representative LLM eval golden set fr
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Jay Tank", email = "tankjai24@gmail.com" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = ["rich>=13.0"]
 keywords = ["llm", "eval", "evaluation", "golden-set", "ai-engineering", "llmops", "prompt", "log-template", "clustering", "cli"]
 classifiers = [
